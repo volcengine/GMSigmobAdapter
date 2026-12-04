@@ -20,7 +20,7 @@ let package = Package(
         .binaryTarget(
             name: "GMSigmobAdapter",
             url: "\(mainURL)/CSJMSigmobAdapter/5.1.4.0/CSJMSigmobAdapter.zip",
-            checksum: "16c29272308b54a7586161aba58c7e47202c64e9e6b425a94af9503b5e88d6e5"
+            checksum: "baa8d610f3245e302a99749d0d9a69ab69a0aa3627caddd1405009183d67d7be"
         ),
         .testTarget(
             name: "GMSigmobAdapterTests",
